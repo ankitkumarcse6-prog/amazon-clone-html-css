@@ -221,3 +221,8 @@ ul a{
 .copyright{
     text-align: center;
 }
+@media (min-width: 1200px) {
+    body {
+        zoom: 0.6;
+    }
+}
